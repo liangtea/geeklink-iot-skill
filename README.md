@@ -2,7 +2,13 @@
 
 用豆包查询 Geeklink 家庭、房间和设备，控制授权范围内的插座和墙壁开关。
 
-## 豆包电脑版
+## 在豆包工作对话中粘贴 Key
+
+在支持本地执行和网络访问的豆包工作模式中，导入 `skills/geeklink-iot`。可以先把本仓库地址发给豆包，请它安装 Geeklink IoT Skill。确认技能已加载后，在同一对话粘贴完整的 `gl_iot_...` 原始 Key，并说「用 Geeklink 列出我家的设备」。
+
+这条路径使用 Skill 自带的 Python 3 脚本，依赖豆包客户端允许执行脚本。对话中的 Key 可能保留在聊天记录里，联调可以使用单独签发、可撤销的 Key。
+
+## 豆包电脑版 MCP 配置
 
 1. 在「插件·技能·伙伴」中打开「插件」，添加自定义插件，名称填 Geeklink。
 2. 传输选择 HTTP，服务器 URL 填 `https://api.geeklink.com.cn/iot/io-api.php`。
