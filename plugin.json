@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "geeklink-iot",
+  "version": "1.0.0",
+  "description": "查询 Geeklink 家庭和设备，控制已授权的开关与插座。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {"zh": "Geeklink 智能家居", "en": "Geeklink Smart Home"},
+      "displayDescription": {"zh": "查询家庭、房间与设备，控制已授权的开关和插座。", "en": "List homes, rooms and devices, and control authorized switches and plugs."},
+      "mcpServers": {
+        "geeklink-iot": {
+          "displayName": {"zh": "Geeklink 设备接口", "en": "Geeklink Device API"},
+          "displayDescription": {"zh": "访问当前授权客户的设备。", "en": "Access the authorized customer's devices."}
+        }
+      }
+    }
+  }
+}

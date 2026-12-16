@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geeklink-iot": {
+      "type": "streamable-http",
+      "url": "https://api.geeklink.com.cn/iot/io-api.php"
+    }
+  }
+}
